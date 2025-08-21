@@ -1,2 +1,3 @@
 # terraform-ec2-batch-deploy
-Terraform module for provisioning large scale ec2 instance
+
+This module provisions and manages up to 30 EC2 instances simultaneously using Terraform.
